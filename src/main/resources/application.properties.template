@@ -1,0 +1,12 @@
+spring.main.banner-mode=off
+logging.level.root=ERROR
+logging.level.org.springframework.ai=ERROR
+logging.level.com.google.cloud=ERROR
+
+# ─── Google Vertex AI Gemini Configuration ────────────────────────────────────
+spring.ai.vertex.ai.gemini.project-id=YOUR_GCP_PROJECT_ID
+spring.ai.vertex.ai.gemini.location=us-central1
+spring.ai.vertex.ai.gemini.credentials-uri=file:/path/to/your-service-account-key.json
+spring.ai.vertex.ai.gemini.chat.options.model=gemini-2.5-flash
+spring.ai.vertex.ai.gemini.transport=rest
+spring.ai.vertex.ai.gemini.chat.options.timeout=60000
